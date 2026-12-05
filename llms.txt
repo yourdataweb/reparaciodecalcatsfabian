@@ -1,10 +1,10 @@
 # Reparació de calçats Fabian
 
-> Sabateria a Rambla de Salvador Samà, 58, Vilanova i la Geltrú. Reparació de calçats Fabian, amb atenció directa i telèfon de contacte.
+> Sabateria a Rambla de Salvador Samà, 58, , Vilanova i la Geltrú. Reparació de calçats Fabian, amb atenció directa i telèfon de contacte.
 
 Sabateria · Vilanova i la Geltrú.
 
-Reparació de calçats Fabian és sabateria a Rambla de Salvador Samà, 58, a Vilanova i la Geltrú.
+Reparació de calçats Fabian és sabateria a Rambla de Salvador Samà, 58, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://reparaciodecalcatsfabian.vilanovailageltru.info/) — default
-- [Español](https://reparaciodecalcatsfabian.vilanovailageltru.info/es/)
-- [English](https://reparaciodecalcatsfabian.vilanovailageltru.info/en/)
+- [Català](https://reparacio-de-calcats-fabian.vilanovailageltru.info/) — default
+- [Español](https://reparacio-de-calcats-fabian.vilanovailageltru.info/es/)
+- [English](https://reparacio-de-calcats-fabian.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://reparaciodecalcatsfabian.vilanovailageltru.info
-- Sitemap: https://reparaciodecalcatsfabian.vilanovailageltru.info/sitemap.xml
+- Home: https://reparacio-de-calcats-fabian.vilanovailageltru.info
+- Sitemap: https://reparacio-de-calcats-fabian.vilanovailageltru.info/sitemap.xml
